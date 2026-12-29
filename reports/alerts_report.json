@@ -1,0 +1,440 @@
+[
+    {
+        "window": "stable",
+        "sample_count": 5000,
+        "model_version": "fraud-model-v1.0",
+        "data_version": "paysim-baseline-v1.0",
+        "thresholds": {
+            "ks_p_value": 0.01,
+            "psi_warning": 0.1,
+            "psi_critical": 0.2,
+            "missing_increase": 0.05,
+            "minimum_samples": 100,
+            "score_psi": 0.2
+        },
+        "feature_results": {
+            "amount": {
+                "baseline_missing_rate": 0.0,
+                "current_missing_rate": 0.0,
+                "missing_rate_increase": 0.0,
+                "ks_statistic": 0.015808333333333313,
+                "ks_p_value": 0.24968547120596984,
+                "psi": 0.0020126687664076314,
+                "drift_status": "STABLE"
+            },
+            "step": {
+                "baseline_missing_rate": 0.0,
+                "current_missing_rate": 0.0,
+                "missing_rate_increase": 0.0,
+                "ks_statistic": 0.0082666666666667,
+                "ks_p_value": 0.9376711255429947,
+                "psi": 0.0010043529299181345,
+                "drift_status": "STABLE"
+            },
+            "type": {
+                "baseline_missing_rate": 0.0,
+                "current_missing_rate": 0.0,
+                "missing_rate_increase": 0.0,
+                "psi": 0.0007658166231336604,
+                "drift_status": "STABLE"
+            }
+        },
+        "alerts": [],
+        "score_monitoring": {
+            "scored_samples": 5000,
+            "unscored_samples": 0,
+            "psi": 0.0016588741662305242,
+            "percentiles": {
+                "5": 0.0006569352775754878,
+                "25": 0.0009538991238369621,
+                "50": 0.0016816710851465006,
+                "75": 0.4351107922962463,
+                "95": 0.8464928186928715,
+                "99": 0.9288839601977377
+            }
+        },
+        "performance": {
+            "total_samples": 5000,
+            "labels_arrived": 5000,
+            "labels_pending": 0,
+            "label_completeness": 1.0,
+            "status": "COMPLETE",
+            "precision": 0.006045949214026602,
+            "recall": 1.0,
+            "f1_score": 0.01201923076923077,
+            "evaluated_samples": 5000
+        },
+        "overall_status": "HEALTHY"
+    },
+    {
+        "window": "seasonal",
+        "sample_count": 10000,
+        "model_version": "fraud-model-v1.0",
+        "data_version": "paysim-baseline-v1.0",
+        "thresholds": {
+            "ks_p_value": 0.01,
+            "psi_warning": 0.1,
+            "psi_critical": 0.2,
+            "missing_increase": 0.05,
+            "minimum_samples": 100,
+            "score_psi": 0.2
+        },
+        "feature_results": {
+            "amount": {
+                "baseline_missing_rate": 0.0,
+                "current_missing_rate": 0.0,
+                "missing_rate_increase": 0.0,
+                "ks_statistic": 0.00744166666666668,
+                "ks_p_value": 0.826348763516456,
+                "psi": 0.0003334402071813364,
+                "drift_status": "STABLE"
+            },
+            "step": {
+                "baseline_missing_rate": 0.0,
+                "current_missing_rate": 0.0,
+                "missing_rate_increase": 0.0,
+                "ks_statistic": 0.0062750000000000306,
+                "ks_p_value": 0.9421694929157197,
+                "psi": 0.0006863716472526299,
+                "drift_status": "STABLE"
+            },
+            "type": {
+                "baseline_missing_rate": 0.0,
+                "current_missing_rate": 0.0,
+                "missing_rate_increase": 0.0,
+                "psi": 7.080711232193404e-05,
+                "drift_status": "STABLE"
+            }
+        },
+        "alerts": [],
+        "score_monitoring": {
+            "scored_samples": 10000,
+            "unscored_samples": 0,
+            "psi": 0.00027890551530406735,
+            "percentiles": {
+                "5": 0.0006569355883602781,
+                "25": 0.0009484949754161147,
+                "50": 0.0015062108209961881,
+                "75": 0.4328583360466336,
+                "95": 0.8551709038944327,
+                "99": 0.9265331958683822
+            }
+        },
+        "performance": {
+            "total_samples": 10000,
+            "labels_arrived": 10000,
+            "labels_pending": 0,
+            "label_completeness": 1.0,
+            "status": "COMPLETE",
+            "precision": 0.004875076173065204,
+            "recall": 0.8,
+            "f1_score": 0.009691096305269533,
+            "evaluated_samples": 10000
+        },
+        "overall_status": "HEALTHY"
+    },
+    {
+        "window": "feature_shift",
+        "sample_count": 5000,
+        "model_version": "fraud-model-v1.0",
+        "data_version": "paysim-baseline-v1.0",
+        "thresholds": {
+            "ks_p_value": 0.01,
+            "psi_warning": 0.1,
+            "psi_critical": 0.2,
+            "missing_increase": 0.05,
+            "minimum_samples": 100,
+            "score_psi": 0.2
+        },
+        "feature_results": {
+            "amount": {
+                "baseline_missing_rate": 0.0,
+                "current_missing_rate": 0.0,
+                "missing_rate_increase": 0.0,
+                "ks_statistic": 0.3032999999999999,
+                "ks_p_value": 0.0,
+                "psi": 0.6647307392667391,
+                "drift_status": "DRIFT_DETECTED"
+            },
+            "step": {
+                "baseline_missing_rate": 0.0,
+                "current_missing_rate": 0.0,
+                "missing_rate_increase": 0.0,
+                "ks_statistic": 0.010524999999999896,
+                "ks_p_value": 0.7448484024505128,
+                "psi": 0.0012218144502628254,
+                "drift_status": "STABLE"
+            },
+            "type": {
+                "baseline_missing_rate": 0.0,
+                "current_missing_rate": 0.0,
+                "missing_rate_increase": 0.0,
+                "psi": 0.7904582003672181,
+                "drift_status": "DRIFT_DETECTED"
+            }
+        },
+        "alerts": [
+            {
+                "severity": "CRITICAL",
+                "feature": "amount",
+                "reason": "Distribution change detected in amount; PSI=0.6647"
+            },
+            {
+                "severity": "CRITICAL",
+                "feature": "type",
+                "reason": "Distribution change detected in type; PSI=0.7905"
+            },
+            {
+                "severity": "WARNING",
+                "feature": "model_prediction_score",
+                "reason": "Prediction score distribution changed; PSI=0.9273"
+            }
+        ],
+        "score_monitoring": {
+            "scored_samples": 5000,
+            "unscored_samples": 0,
+            "psi": 0.9273406426618237,
+            "percentiles": {
+                "5": 0.0009243174618443014,
+                "25": 0.009607507822645786,
+                "50": 0.48301538463598315,
+                "75": 0.8226716931879561,
+                "95": 0.9008420440918977,
+                "99": 0.9623367284222161
+            }
+        },
+        "performance": {
+            "total_samples": 5000,
+            "labels_arrived": 5000,
+            "labels_pending": 0,
+            "label_completeness": 1.0,
+            "status": "COMPLETE",
+            "precision": 0.000819672131147541,
+            "recall": 0.5,
+            "f1_score": 0.0016366612111292963,
+            "evaluated_samples": 5000
+        },
+        "overall_status": "ALERT"
+    },
+    {
+        "window": "missing_feature",
+        "sample_count": 5000,
+        "model_version": "fraud-model-v1.0",
+        "data_version": "paysim-baseline-v1.0",
+        "thresholds": {
+            "ks_p_value": 0.01,
+            "psi_warning": 0.1,
+            "psi_critical": 0.2,
+            "missing_increase": 0.05,
+            "minimum_samples": 100,
+            "score_psi": 0.2
+        },
+        "feature_results": {
+            "amount": {
+                "baseline_missing_rate": 0.0,
+                "current_missing_rate": 0.15,
+                "missing_rate_increase": 0.15,
+                "ks_statistic": 0.012316176470588136,
+                "ks_p_value": 0.6392108621075043,
+                "psi": 0.0035104049992888673,
+                "drift_status": "STABLE"
+            },
+            "step": {
+                "baseline_missing_rate": 0.0,
+                "current_missing_rate": 0.0,
+                "missing_rate_increase": 0.0,
+                "ks_statistic": 0.011674999999999935,
+                "ks_p_value": 0.6211189341392827,
+                "psi": 0.0008531026653782105,
+                "drift_status": "STABLE"
+            },
+            "type": {
+                "baseline_missing_rate": 0.0,
+                "current_missing_rate": 0.0,
+                "missing_rate_increase": 0.0,
+                "psi": 0.00020751374171665258,
+                "drift_status": "STABLE"
+            }
+        },
+        "alerts": [
+            {
+                "severity": "CRITICAL",
+                "feature": "amount",
+                "reason": "Missing feature alert: amount missing rate increased from 0.00% to 15.00%"
+            }
+        ],
+        "score_monitoring": {
+            "scored_samples": 4250,
+            "unscored_samples": 750,
+            "psi": 0.0009068915927051332,
+            "percentiles": {
+                "5": 0.0006558607134284467,
+                "25": 0.0009459478215334364,
+                "50": 0.0014851059007854263,
+                "75": 0.4334591804084189,
+                "95": 0.853227157477444,
+                "99": 0.9294078535281677
+            }
+        },
+        "performance": {
+            "total_samples": 5000,
+            "labels_arrived": 5000,
+            "labels_pending": 0,
+            "label_completeness": 1.0,
+            "status": "COMPLETE",
+            "precision": 0.0028653295128939827,
+            "recall": 0.6666666666666666,
+            "f1_score": 0.005706134094151213,
+            "evaluated_samples": 4250
+        },
+        "overall_status": "ALERT"
+    },
+    {
+        "window": "delayed_labels",
+        "sample_count": 5000,
+        "model_version": "fraud-model-v1.0",
+        "data_version": "paysim-baseline-v1.0",
+        "thresholds": {
+            "ks_p_value": 0.01,
+            "psi_warning": 0.1,
+            "psi_critical": 0.2,
+            "missing_increase": 0.05,
+            "minimum_samples": 100,
+            "score_psi": 0.2
+        },
+        "feature_results": {
+            "amount": {
+                "baseline_missing_rate": 0.0,
+                "current_missing_rate": 0.0,
+                "missing_rate_increase": 0.0,
+                "ks_statistic": 0.010416666666666685,
+                "ks_p_value": 0.7561557148372103,
+                "psi": 0.0020929416730070234,
+                "drift_status": "STABLE"
+            },
+            "step": {
+                "baseline_missing_rate": 0.0,
+                "current_missing_rate": 0.0,
+                "missing_rate_increase": 0.0,
+                "ks_statistic": 0.010474999999999957,
+                "ks_p_value": 0.750080789983404,
+                "psi": 0.0006327958163542335,
+                "drift_status": "STABLE"
+            },
+            "type": {
+                "baseline_missing_rate": 0.0,
+                "current_missing_rate": 0.0,
+                "missing_rate_increase": 0.0,
+                "psi": 0.0006214014456593908,
+                "drift_status": "STABLE"
+            }
+        },
+        "alerts": [],
+        "score_monitoring": {
+            "scored_samples": 5000,
+            "unscored_samples": 0,
+            "psi": 0.0008402617369773258,
+            "percentiles": {
+                "5": 0.0006590710286190084,
+                "25": 0.0009477754898417125,
+                "50": 0.001463820767410538,
+                "75": 0.4296995798618961,
+                "95": 0.855090724449954,
+                "99": 0.9301683023642703
+            }
+        },
+        "performance": {
+            "total_samples": 5000,
+            "labels_arrived": 2999,
+            "labels_pending": 2001,
+            "label_completeness": 0.5998,
+            "status": "INCOMPLETE",
+            "metrics": "UNAVAILABLE",
+            "reason": "Ground-truth labels are incomplete. Pending labels are not treated as negatives."
+        },
+        "overall_status": "HEALTHY"
+    },
+    {
+        "window": "performance_degradation",
+        "sample_count": 5000,
+        "model_version": "fraud-model-v1.0",
+        "data_version": "paysim-baseline-v1.0",
+        "thresholds": {
+            "ks_p_value": 0.01,
+            "psi_warning": 0.1,
+            "psi_critical": 0.2,
+            "missing_increase": 0.05,
+            "minimum_samples": 100,
+            "score_psi": 0.2
+        },
+        "feature_results": {
+            "amount": {
+                "baseline_missing_rate": 0.0,
+                "current_missing_rate": 0.0,
+                "missing_rate_increase": 0.0,
+                "ks_statistic": 0.3032999999999999,
+                "ks_p_value": 0.0,
+                "psi": 0.6647307392667391,
+                "drift_status": "DRIFT_DETECTED"
+            },
+            "step": {
+                "baseline_missing_rate": 0.0,
+                "current_missing_rate": 0.0,
+                "missing_rate_increase": 0.0,
+                "ks_statistic": 0.010524999999999896,
+                "ks_p_value": 0.7448484024505128,
+                "psi": 0.0012218144502628254,
+                "drift_status": "STABLE"
+            },
+            "type": {
+                "baseline_missing_rate": 0.0,
+                "current_missing_rate": 0.0,
+                "missing_rate_increase": 0.0,
+                "psi": 0.7904582003672181,
+                "drift_status": "DRIFT_DETECTED"
+            }
+        },
+        "alerts": [
+            {
+                "severity": "CRITICAL",
+                "feature": "amount",
+                "reason": "Distribution change detected in amount; PSI=0.6647"
+            },
+            {
+                "severity": "CRITICAL",
+                "feature": "type",
+                "reason": "Distribution change detected in type; PSI=0.7905"
+            },
+            {
+                "severity": "WARNING",
+                "feature": "model_prediction_score",
+                "reason": "Prediction score distribution changed; PSI=0.9273"
+            }
+        ],
+        "score_monitoring": {
+            "scored_samples": 5000,
+            "unscored_samples": 0,
+            "psi": 0.9273406426618237,
+            "percentiles": {
+                "5": 0.0009243174618443014,
+                "25": 0.009607507822645786,
+                "50": 0.48301538463598315,
+                "75": 0.8226716931879561,
+                "95": 0.9008420440918977,
+                "99": 0.9623367284222161
+            }
+        },
+        "performance": {
+            "total_samples": 5000,
+            "labels_arrived": 5000,
+            "labels_pending": 0,
+            "label_completeness": 1.0,
+            "status": "COMPLETE",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0,
+            "evaluated_samples": 5000
+        },
+        "overall_status": "ALERT"
+    }
+]

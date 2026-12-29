@@ -1,0 +1,14 @@
+{
+    "project": "ZNP-DS-06",
+    "fixture_version": "1.0",
+    "random_seed": 42,
+    "scenarios": {
+        "stable": "Reference-like input",
+        "seasonal": "Increased volume without deliberate feature shift",
+        "feature_shift": "Amount and transaction type changed",
+        "missing_feature": "15% amount missing",
+        "delayed_labels": "40% labels pending",
+        "performance_degradation": "Changed fraud-label pattern"
+    },
+    "delayed_label_policy": "Pending labels are null and must never be treated as negatives"
+}

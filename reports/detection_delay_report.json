@@ -1,0 +1,70 @@
+{
+    "test": "Sequential Feature Drift Detection",
+    "window_size": 1000,
+    "drift_onset_window": 6,
+    "first_detection_window": 6,
+    "detection_delay_windows": 1,
+    "status": "DETECTED",
+    "window_results": [
+        {
+            "window_number": 1,
+            "sample_count": 1000,
+            "drift_detected": false,
+            "alert_count": 0
+        },
+        {
+            "window_number": 2,
+            "sample_count": 1000,
+            "drift_detected": false,
+            "alert_count": 0
+        },
+        {
+            "window_number": 3,
+            "sample_count": 1000,
+            "drift_detected": false,
+            "alert_count": 0
+        },
+        {
+            "window_number": 4,
+            "sample_count": 1000,
+            "drift_detected": false,
+            "alert_count": 0
+        },
+        {
+            "window_number": 5,
+            "sample_count": 1000,
+            "drift_detected": false,
+            "alert_count": 0
+        },
+        {
+            "window_number": 6,
+            "sample_count": 1000,
+            "drift_detected": true,
+            "alert_count": 3
+        },
+        {
+            "window_number": 7,
+            "sample_count": 1000,
+            "drift_detected": true,
+            "alert_count": 3
+        },
+        {
+            "window_number": 8,
+            "sample_count": 1000,
+            "drift_detected": true,
+            "alert_count": 3
+        },
+        {
+            "window_number": 9,
+            "sample_count": 1000,
+            "drift_detected": true,
+            "alert_count": 3
+        },
+        {
+            "window_number": 10,
+            "sample_count": 1000,
+            "drift_detected": true,
+            "alert_count": 3
+        }
+    ]
+}

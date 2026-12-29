@@ -1,0 +1,16 @@
+{
+    "project_id": "ZNP-DS-06",
+    "dataset": "PaySim",
+    "source": "Kaggle - ealaxi/paysim1",
+    "dataset_version": "1.0",
+    "random_seed": 42,
+    "original_rows": 6362620,
+    "baseline_rows": 30000,
+    "monitoring_rows": 20000,
+    "baseline_end_step": 445,
+    "monitoring_windows": 4,
+    "label_column": "isFraud",
+    "sampling_method": "Random sampling within chronological partitions",
+    "license": "Verify on Kaggle dataset page",
+    "access_date": "2026-12-29"
+}
